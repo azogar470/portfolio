@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashutosh Patil — Portfolio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<header><b>AP<i>//</i></b><a href="mailto:ashutoshpatil470@gmail.com">Email me ↗</a></header>
+<main>
+<h1>Ashutosh Patil<i>.</i></h1>
+<div class="stage">
+<svg aria-hidden="true" id="web" viewBox="-500 -500 1000 1000"></svg>
+<img id="model" src="portrait.svg" alt="Spider-Man in his red and blue suit">
+<button data-x="-1" data-y="1">Projects</button>
+<button data-x="1" data-y="1">Skills</button>
+<button data-x="-1" data-y="-1">About</button>
+<button data-x="1" data-y="-1">Contact</button>
+</div>
+<p class="hint">Select a section to explore</p>
+</main>
+<dialog id="projects"><h2>Projects</h2><details open><summary><small>01</small><strong>PsyTrade</strong><em>Flask / Trading analytics</em></summary>
+<p>Do trading habits change near the closing bell? I built PsyTrade to compare profit and loss across sessions and flag patterns like overtrading and revenge trading. Traders can review those patterns alongside momentum, volatility and win rates for options and futures.</p><p><a href="https://psytrade-zeta.vercel.app/documentation">Read PsyTrade documentation ↗</a></p></details>
+<details><summary><small>02</small><strong>DevOps Orchestrator</strong><em>Docker / Kubernetes</em></summary>
+<p>I split Node.js and Python workloads into separate Docker containers so each service could scale independently. I used Kubernetes to orchestrate the services and deployed multiple applications on the platform.</p></details>
+<details><summary><small>03</small><strong>Smart Student Hub</strong><em>Django / Gemini</em></summary>
+<p>I built a Django app that turns faculty-approved achievements into PDF and web portfolios. Students get career suggestions based on their skills through Gemini. Placement and accreditation teams can review the same records in reporting dashboards.</p></details>
+<details><summary><small>04</small><strong>BachatBazar</strong><em>Django / PostgreSQL</em></summary>
+<p>I built a second-hand marketplace where people can list and buy pre-owned goods. I paired a responsive JavaScript interface with Django, stored accounts and listings in PostgreSQL and deployed the app on Render.</p></details>
+</dialog>
+<dialog id="skills"><h2>Skills</h2><dl>
+<div><dt>Programming</dt><dd>Python, C++, JavaScript</dd></div>
+<div><dt>Frontend</dt><dd>HTML, CSS, React</dd></div>
+<div><dt>Backend</dt><dd>Django, Flask, Node.js, Express.js</dd></div>
+<div><dt>Databases</dt><dd>PostgreSQL, MongoDB, SQLite</dd></div>
+<div><dt>Infrastructure</dt><dd>Linux, Docker, Kubernetes (basic)</dd></div>
+<div><dt>Foundations</dt><dd>Data structures and algorithms</dd></div>
+</dl></dialog>
+<dialog id="about"><h2>About</h2><div><p>I’m studying for a Bachelor of Technology at Madhav Institute of Technology and Science, Gwalior (2024–2028).</p><p>I work mainly with Python and JavaScript. I speak English and Hindi.</p></div></dialog>
+<dialog id="contact"><h2>Contact</h2><p>Have a project in mind?</p><a href="mailto:ashutoshpatil470@gmail.com">ashutoshpatil470@gmail.com ↗</a></dialog>
+<script src="menu.js"></script>
+</html>
